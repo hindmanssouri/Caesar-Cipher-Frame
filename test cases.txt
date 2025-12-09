@@ -1,0 +1,13 @@
+| **Offset (ComboBox)** | **Input Text** | **Expected Output** | **Purpose / What It Tests**          |
+| :-------------------: | :------------- | :------------------ | :----------------------------------- |
+|           A           | HELLO          | HELLO               | No shift (base case)                 |
+|           B           | HELLO          | IFMMP               | Shift by 1 position                  |
+|           C           | HELLO          | JGNNQ               | Shift by 2 positions                 |
+|           H           | HI             | OP                  | Shift by 7 (example from assignment) |
+|           Z           | HI             | GH                  | Wrap-around at end of alphabet       |
+|           K           | JAVA           | TKFK                | Double-digit shift (10)              |
+|           A           | hello          | HELLO               | Lowercase automatically converted    |
+|           D           | ZOO            | CRR                 | Wrap-around with multiple letters    |
+|           A           | HELLO WORLD    | HELLO WORLD         | Spaces remain unchanged              |
+|           F           | JAVA@123       | OFAF@123            | Numbers and symbols unchanged        |
+|           C           | hello          | JGNNQ               | Lowercase automatically converted    |
